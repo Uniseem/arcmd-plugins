@@ -31,7 +31,7 @@ catalog:
     fi
     go vet ./...
     go test -v ./...
-    go run ./scripts/build_catalog.go
+    go run ./scripts/build_catalog.go -base-url https://github.com/Uniseem/arcmd-plugins/releases/download
     test -s dist/releases.tsv
     test -s dist/index.json
     mv dist release-files
